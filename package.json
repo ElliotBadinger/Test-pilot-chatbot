@@ -1,0 +1,13 @@
+{
+  "name": "test-pilot-chatbot-ops",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify": "python3 -m py_compile tutorial.py && node --check scripts/live-verify-telegram.mjs",
+    "live:telegram": "node scripts/live-verify-telegram.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.19.1"
+  }
+}
